@@ -1,0 +1,11 @@
+numpy
+pandas
+tensorflow==2.12.0
+opencv-python
+fastapi
+uvicorn
+python-multipart
+pillow
+matplotlib
+scikit-learn
+aiofiles
